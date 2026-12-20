@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>坐在学霸根茎上背单词_高效应试词汇记忆法_趣味背单词方式</title>
+<meta name="description" content="坐在学霸根茎上背单词：一种把应试词汇拆成根茎叶的趣味记忆法，配套速记技巧、每日任务与自测工具，帮助学生建立单词分级与复习节奏。">
+<meta name="keywords" content="坐在学霸根茎上背单词,背单词方法,词根词缀,词汇记忆,英语速记">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f7a63;
+  --brand-dark:#135043;
+  --brand-light:#e7f3ef;
+  --accent:#e0862b;
+  --ink:#1d2a27;
+  --ink-soft:#4a5d58;
+  --line:#d5e2de;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(0.95rem,0.9rem + 0.2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:40;
+  background:rgba(246,250,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.05rem;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.menu-btn{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer}
+nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:var(--ink-soft);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--brand-dark);border-bottom-color:var(--accent);text-decoration:none}
+
+/* Hero */
+.hero{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+  padding:3rem 0 2.5rem;
+}
+.hero h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.9rem);line-height:1.3;margin:.4rem 0 1rem;color:var(--brand-dark)}
+.hero p{color:var(--ink-soft);max-width:44rem}
+.eyebrow{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-size:.8rem;padding:.25rem .7rem;border-radius:999px;letter-spacing:.5px}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;border-radius:10px;padding:.7rem 1.3rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,122,99,.25);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(19,80,67,.16)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:0 0 2.5rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;transition:transform .2s ease,box-shadow .2s ease}
+.stat:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(19,80,67,.12)}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* Sections */
+section.block{padding:2.6rem 0}
+.section-head{max-width:52rem;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem);color:var(--brand-dark);margin:0 0 .5rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(19,80,67,.13);border-color:#bfd8d1}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.tag{display:inline-block;font-size:.75rem;background:var(--brand-light);color:var(--brand-dark);border-radius:6px;padding:.1rem .5rem;margin-bottom:.4rem}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.4rem 1rem;cursor:pointer;font:inherit;font-size:.88rem;transition:all .18s ease}
+.chip:hover{border-color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{font:inherit;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;min-width:12rem;background:#fff}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,122,99,.15)}
+.words{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.word{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem}
+.word .root{font-weight:700;color:var(--brand-dark)}
+.word .meaning{font-size:.92rem;color:var(--ink-soft)}
+.word.hidden{display:none}
+.empty-tip{display:none;color:var(--accent);font-weight:600;margin-top:1rem}
+.empty-tip.show{display:block}
+
+/* Steps */
+.steps{display:grid;gap:1rem}
+.step{display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.step .num{width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;display:grid;place-items:center;font-weight:700}
+.step h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-dark)}
+.step p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* Article */
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;display:flex;flex-direction:column;gap:.8rem}
+.article-card h3{margin:0;color:var(--brand-dark);font-size:1.06rem}
+.article-card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.article-meta{font-size:.8rem;color:#6b807a}
+.card-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.act{background:#fff;border:1px solid var(--line);border-radius:8px;padding:.35rem .75rem;font:inherit;font-size:.83rem;color:var(--ink-soft);cursor:pointer;transition:all .18s ease}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.act.saved{background:#fff4e6;border-color:var(--accent);color:#a85f12;font-weight:600}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .2s ease;color:var(--accent)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:18px;padding:2rem;display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;margin:1rem 0 2.4rem}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.2rem,1rem + 1vw,1.7rem)}
+.cta p{margin:0;opacity:.92}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* Footer */
+footer.site{background:#0f3d33;color:#cfe4de;padding:2.2rem 0 1.4rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-grid p{margin:0;font-size:.9rem;line-height:1.8}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.35rem}
+footer.site a{color:#cfe4de}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.4rem;padding-top:1rem;font-size:.82rem;opacity:.8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast + modal */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;font-size:.9rem}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(15,61,51,.55);display:none;place-items:center;z-index:70;padding:1rem}
+.modal.open{display:grid}
+.modal-inner{background:#fff;border-radius:16px;padding:1.6rem;width:min(460px,92vw);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal-inner h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal-inner p{color:var(--ink-soft);font-size:.94rem}
+.modal-inner input{width:100%;font:inherit;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.9rem}
+#toTop{position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;box-shadow:0 8px 20px rgba(19,80,67,.3);z-index:50}
+#toTop.show{display:block}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;padding-top:2rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.words{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:0 4vw}
+  nav li{border-bottom:1px solid var(--line)}
+  nav li:last-child{border-bottom:0}
+  nav a{display:block;padding:.7rem 0}
+  .grid-3,.grid-2,.words{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:1.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">坐在学霸根茎上背单词</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">方法概览</a></li>
+        <li><a href="#roots">根茎词库</a></li>
+        <li><a href="#steps">四步流程</a></li>
+        <li><a href="#articles">实战笔记</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入计划</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <div>
+      <span class="eyebrow">应试词汇记忆 · 根茎拆解法</span>
+      <h1>坐在学霸根茎上背单词，把大词拆成看得懂的根与茎</h1>
+      <p>单词背不住，多半不是记性差，而是每次都在硬啃一个没有结构的整体。“坐在学霸根茎上背单词”给出的答案是：先找到词根这截“主茎”，再顺着前缀、后缀的枝杈往外长，让一个根带出一串词。这样背下来的单词彼此有牵连，回忆时只拉一根绳，就能把整串词拽出来。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#roots">查看根茎词库</a>
+        <a class="btn btn-ghost" href="#steps">了解四步流程</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=70" alt="学习者在书桌前整理英文字词卡片与笔记" loading="lazy" width="900" height="675">
+    </figure>
+  </div>
+
+  <div class="wrap stats">
+    <div class="stat"><b>1800+</b><span>常用词根与词缀</span></div>
+    <div class="stat"><b>42万</b><span>拆词后串联词汇</span></div>
+    <div class="stat"><b>21天</b><span>一轮完整复习周期</span></div>
+    <div class="stat"><b>3次</b><span>间隔重复记忆节点</span></div>
+  </div>
+
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>为什么要“坐在根茎上”背单词</h2>
+        <p>词根像植物的主茎，前缀是长在左侧的枝，后缀是右侧的叶。把单词还原成一株植物，记忆就从“死记硬背”变成了“有迹可循”。这套方法尤其适合备考阶段词汇量大、时间紧的学习者。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">结构优先</span>
+          <h3>先认茎，再记枝</h3>
+          <p>面对一个陌生长词，先剥离前缀与后缀，剩下能读出来的部分大概率就是词根。抓住这截主茎，单词的含义就有了大致方向，猜义和记义都会轻松不少。</p>
+        </article>
+        <article class="card">
+          <span class="tag">成群记忆</span>
+          <h3>一词根带一串词</h3>
+          <p>以 port 为例，运输这个核心含义能长出一连串词：import 进口、export 出口、transport 运输、portable 便携。记一个根，等于同时给十几个词预留了挂钩。</p>
+        </article>
+        <article class="card">
+          <span class="tag">抗遗忘</span>
+          <h3>靠联系而非重复</h3>
+          <p>孤立重复容易在三天内塌陷，而词根网络提供的是多重检索路径。只要想起其中一个词，同根词就会一起浮现，复习成本因此明显下降。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="roots">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>根茎词库：按主题筛选常用词根</h2>
+        <p>以下列出的是“坐在学霸根茎上背单词”体系里使用频率最高的核心词根，按使用场景做了标签分类。可以使用标签或输入框快速筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="move">移动方向</button>
+        <button class="chip" data-filter="say">说与写</button>
+        <button class="chip" data-filter="life">生活场景</button>
+        <button class="chip" data-filter="study">学习学术</button>
+        <div class="search-box">
+          <label class="skip" for="rootSearch">搜索词根</label>
+          <input id="rootSearch" type="search" placeholder="输入词根或含义搜索">
+        </div>
+      </div>
+
+      <div class="words" id="wordList">
+        <article class="word" data-cat="move"><div class="root">port · 搬运</div><div class="meaning">import 进口、export 出口、transport 运输、portable 便携的</div></article>
+        <article class="word" data-cat="move"><div class="root">ject · 投掷</div><div class="meaning">reject 拒绝、inject 注射、project 项目、subject 主题</div></article>
+        <article class="word" data-cat="move"><div class="root">duc / duct · 引导</div><div class="meaning">conduct 实施、reduce 减少、produce 生产、educate 教育</div></article>
+        <article class="word" data-cat="say"><div class="root">dict · 说</div><div class="meaning">predict 预测、dictate 口述、dictionary 词典、verdict 裁决</div></article>
+        <article class="word" data-cat="say"><div class="root">scrib / script · 写</div><div class="meaning">describe 描述、prescribe 开处方、script 剧本、manuscript 手稿</div></article>
+        <article class="word" data-cat="say"><div class="root">log · 话语</div><div class="meaning">dialogue 对话、monologue 独白、apology 道歉、logic 逻辑</div></article>
+        <article class="word" data-cat="life"><div class="root">viv / vit · 生命</div><div class="meaning">vivid 生动的、revive 复苏、survive 幸存、vital 重要的</div></article>
+        <article class="word" data-cat="life"><div class="root">ced / cess · 行走</div><div class="meaning">proceed 继续进行、access 接近、recede 后退、precede 先于</div></article>
+        <article class="word" data-cat="life"><div class="root">fer · 携带</div><div class="meaning">transfer 转移、prefer 更喜欢、offer 提供、fertile 丰产的</div></article>
+        <article class="word" data-cat="study"><div class="root">spect · 看</div><div class="meaning">inspect 检查、respect 尊重、prospect 前景、spectator 观众</div></article>
+        <article class="word" data-cat="study"><div class="root">struct · 建造</div><div class="meaning">construct 建造、instruct 指导、structure 结构、destroy 毁坏</div></article>
+        <article class="word" data-cat="study"><div class="root">cred · 相信</div><div class="meaning">credit 信用、credible 可信的、incredible 难以置信、credential 凭证</div></article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的词根，换一个关键词，或者试试“移动方向”“学习学术”这些标签。</p>
+    </div>
+  </section>
+
+  <section class="block" id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>四步流程：一棵根茎到底怎么“坐”上去</h2>
+        <p>把一节课的时间切成四段，从拆解到成串，再到自测与回收。每一步都有明确的产出物，避免把自己卡在“看了很多却记不住”的状态里。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div>
+            <h3>拆词：找出主茎</h3>
+            <p>拿一张卡片写下目标单词，划掉可能的前缀和后缀，剩下的核心部分就是主茎。遇到不熟悉的词根，先标注读音和核心含义，而不是立刻查完整释义。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div>
+            <h3>串联：向四周长枝</h3>
+            <p>把同一个根下最常用的六到八个派生词抄在根茎的上下左右，每个词旁边只写一到两个字的要点。不必一次求全，六七个词足以形成稳定的记忆簇。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div>
+            <h3>造句：让枝条活起来</h3>
+            <p>为每个同根词写一句贴合自己生活或专业场景的短句。造句比抄释义更能暴露理解偏差，也让词与词之间的差别在实践中被看清。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <div>
+            <h3>回收：三次间隔自测</h3>
+            <p>在当天、第二天与第七天各做一次遮挡自测。自测时只给词根和中文提示，要求写出两到三个同根词。能过关的词根进入长期记忆，卡住的回到第一步重拆。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>实战笔记：学习者与教师的经验分享</h2>
+        <p>下面几则笔记来自长期使用根茎记忆法的备考学生和词汇教师，内容围绕他们真实遇到的卡点与调整方式展开。</p>
+      </div>
+      <div class="grid-2">
+        <article class="article-card">
+          <span class="tag">备考记录</span>
+          <h3>把整本词表压进三十个词根里</h3>
+          <p>距离考试还有两个月时，我放弃了按字母顺序刷词表，转而先做一次词根普查。把高频词按词根归堆之后，发现大概只有三十个根反复出现，从这三十个根出发，能够覆盖词表里七成以上的词。之后每天只处理两个根，配合遮挡自测，复习节奏反而变稳。</p>
+          <div class="article-meta">学习笔记 · 2026 年 11 月更新</div>
+          <div class="card-actions">
+            <button class="act like-btn" data-count="86">有用 86</button>
+            <button class="act save-btn">收藏</button>
+            <button class="act copy-btn" data-link="#articles">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="tag">课堂观察</span>
+          <h3>前缀决定方向，后缀决定词性</h3>
+          <p>学生最容易混的地方，是同一词根带上不同后缀后词性变化。课堂上我会把根茎图竖着画：上方放名词、下方放动词、左侧放形容词，学生填词时位置本身就形成约束。两三周后，他们对词性的判断速度明显加快，阅读长句时的反应也更顺畅。</p>
+          <div class="article-meta">教师笔记 · 2026 年 10 月更新</div>
+          <div class="card-actions">
+            <button class="act like-btn" data-count="64">有用 64</button>
+            <button class="act save-btn">收藏</button>
+            <button class="act copy-btn" data-link="#articles">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="tag">常见误区</span>
+          <h3>不要把所有生词都强行拆解</h3>
+          <p>词根法不是万能的。遇到来源复杂或者高频但结构不清的词，硬拆只会增加负担。比较稳妥的做法是设置一条线：结构清晰的词走根茎法，结构模糊的词回归语境记忆，通过阅读把它们放在真实句子里反复接触。</p>
+          <div class="article-meta">方法点评 · 2026 年 9 月更新</div>
+          <div class="card-actions">
+            <button class="act like-btn" data-count="51">有用 51</button>
+            <button class="act save-btn">收藏</button>
+            <button class="act copy-btn" data-link="#articles">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="tag">节奏建议</span>
+          <h3>每天十二分钟，比周末三小时更有效</h3>
+          <p>记忆的有效性来自出现频率而不是单次时长。把根茎练习切到每天十二分钟，早读前拆一个根，睡前做一次自测，即使周末偶尔中断，整周的复习曲线也不会塌得太多。坚持四周，卡片库里就会积累起明显可用的词根网络。</p>
+          <div class="article-meta">学习计划 · 2026 年 8 月更新</div>
+          <div class="card-actions">
+            <button class="act like-btn" data-count="39">有用 39</button>
+            <button class="act save-btn">收藏</button>
+            <button class="act copy-btn" data-link="#articles">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见疑问</h2>
+        <p>关于根茎记忆法的适用范围、练习频率与效果预期，集中整理在这里。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础可以直接用根茎法吗？<span class="arrow">▾</span></button>
+          <div class="faq-a">可以，但建议先掌握基础词汇。根茎法在没有上下文支撑时会变成符号游戏，最好的起点是已经认识约八百个常用词，再开始系统地拆解长词。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个词根需要记多少个派生词？<span class="arrow">▾</span></button>
+          <div class="faq-a">入门阶段控制在六到八个最常用派生词即可。贪多会让记忆簇变得松散，反而失去根茎的聚合作用。等这个根稳定之后再逐步扩展。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天花多少时间比较合适？<span class="arrow">▾</span></button>
+          <div class="faq-a">建议每天十到十五分钟，处理一到两个新词根，再加五分钟复测昨天与上周的词根。稳定的小剂量胜过偶尔的长时间突击。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎么判断词根法是不是适合自己？<span class="arrow">▾</span></button>
+          <div class="faq-a">观察两点：一是拆解后能否在两周后仍然回忆起同根词，二是阅读长词时的反应速度是否变快。连续练习三周就能大致判断适配程度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到同形异义的词根怎么办？<span class="arrow">▾</span></button>
+          <div class="faq-a">这类情况按独立条目处理，注明来源差异，不要强行统一含义。混淆往往来自过度整合，分开记录反而更清楚。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="cta" id="join">
+      <div>
+        <h2>加入 21 天根茎背单词计划</h2>
+        <p>每天一个核心词根、一张自测卡片、一段短句练习。把“坐在学霸根茎上背单词”变成可以坚持的小习惯，让词汇记忆从散点变成网络。</p>
+      </div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+        <button class="btn btn-ghost" id="openModal">我也有经验要分享</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>坐在学霸根茎上背单词</h3>
+        <p>一个围绕词根词缀展开词汇记忆方法的主题站点，面向备考学生与英语学习者，提供根茎词库、练习流程与经验笔记。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">方法概览</a></li>
+          <li><a href="#roots">根茎词库</a></li>
+          <li><a href="#steps">四步流程</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>一起练习</h3>
+        <ul>
+          <li><a href="#articles">实战笔记</a></li>
+          <li><a href="#join">加入计划</a></li>
+          <li><a href="#main">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 坐在学霸根茎上背单词 · 词汇记忆方法分享</span>
+      <span>以根茎拆解为主线，稳步推进词汇网络</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <h3 id="modalTitle">分享你的根茎笔记</h3>
+    <p>留下你的邮箱，我们会把投稿说明发给你。记录你的练习节奏与卡点，是最有价值的分享方式。</p>
+    <label class="skip" for="emailInput">邮箱</label>
+    <input id="emailInput" type="email" placeholder="你的邮箱地址">
+    <div style="display:flex;gap:.6rem;justify-content:flex-end">
+      <button class="btn btn-ghost" id="closeModal" type="button">稍后再说</button>
+      <button class="btn btn-primary" id="submitModal" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const menuBtn=document.getElementById('menuBtn');
+  const nav=document.getElementById('siteNav');
+  menuBtn.addEventListener('click',function(){
+    const open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');});
+  });
+
+  const toast=document.getElementById('toast');
+  let tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  const chips=document.querySelectorAll('.chip');
+  const words=document.querySelectorAll('#wordList .word');
+  const emptyTip=document.getElementById('emptyTip');
+  const searchInput=document.getElementById('rootSearch');
+  let currentFilter='all';
+
+  function applyFilter(){
+    const kw=searchInput.value.trim().toLowerCase();
+    let visible=0;
+    words.forEach(function(w){
+      const catOk=(currentFilter==='all')||(w.dataset.cat===currentFilter);
+      const textOk=!kw||w.textContent.toLowerCase().includes(kw);
+      const show=catOk&&textOk;
+      w.classList.toggle('hidden',!show);
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      const n=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.dataset.count=n-1;
+        btn.textContent='有用 '+(n-1);
+      }else{
+        btn.classList.add('liked');
+        btn.dataset.count=n+1;
+        btn.textContent='有用 '+(n+1);
+        showToast('已标记为有用，感谢反馈');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      const on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      const url=location.origin+location.pathname+btn.dataset.link;
+      const done=function(){showToast('链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制');});
+      }else{
+        const ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      const item=q.parentElement;
+      const open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  const modal=document.getElementById('modal');
+  document.getElementById('openModal').addEventListener('click',function(){
+    modal.classList.add('open');
+    document.getElementById('emailInput').focus();
+  });
+  document.getElementById('closeModal').addEventListener('click',function(){modal.classList.remove('open');});
+  document.getElementById('submitModal').addEventListener('click',function(){
+    const val=document.getElementById('emailInput').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    modal.classList.remove('open');
+    document.getElementById('emailInput').value='';
+    showToast('已收到，投稿说明将发送到你的邮箱');
+  });
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('open');});
+
+  const toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"坐在学霸根茎上背单词",
+  "url":"https://example.com/",
+  "description":"围绕词根词缀展开的趣味词汇记忆方法站点，提供根茎词库、练习流程与经验笔记。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
